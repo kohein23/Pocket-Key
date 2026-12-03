@@ -1,0 +1,6 @@
+{
+  "name": "PocketKey",
+  "description": "Mobile-first tactile QWERTY hardware phone interface with a permanent fixed keyboard and Note, Calculator, Browser, and AI apps.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
