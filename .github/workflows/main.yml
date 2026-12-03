@@ -21,11 +21,11 @@ jobs:
           distribution: 'temurin'
       - name: Install dependencies & Build Web App
         run: |
-          npm install
+          npm install --legacy-peer-deps
           npm run build
       - name: Add Capacitor Android & Build APK
         run: |
-          npm install @capacitor/core @capacitor/cli @capacitor/android
+          npm install @capacitor/core @capacitor/cli @capacitor/android --legacy-peer-deps
           npx cap init "PocketKey" "com.example.pocketkey" --web-dir=dist
           npx cap add android
           npx cap sync android
